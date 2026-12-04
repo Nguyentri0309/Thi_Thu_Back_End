@@ -1,0 +1,19 @@
+bin/
+obj/
+.vs/
+.vscode/
+
+*.user
+*.suo
+*.userprefs
+
+# local secrets / config
+appsettings.Development.json
+appsettings.local.json
+appsettings.*.secrets.json
+secrets.json
+
+# build outputs
+*.dll
+*.exe
+*.pdb
